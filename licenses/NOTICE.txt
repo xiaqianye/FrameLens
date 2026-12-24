@@ -1,0 +1,13 @@
+Third-party software, dynamically loaded from _internal. Original projects and source:
+Python https://www.python.org/downloads/source/
+Qt and Qt for Python (PySide6, Shiboken) 6.10.3, LGPLv3
+https://download.qt.io/archive/qt/6.10/6.10.3/
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+https://www.gnu.org/licenses/lgpl-3.0.txt
+PyAV https://github.com/PyAV-Org/PyAV
+FFmpeg https://ffmpeg.org/download.html
+OpenCV https://github.com/opencv/opencv-python
+NumPy https://github.com/numpy/numpy
+Pillow https://github.com/python-pillow/Pillow
+PyInstaller https://github.com/pyinstaller/pyinstaller
+See package licenses and distribution notices. No warranty.
