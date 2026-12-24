@@ -2,7 +2,7 @@
 
 **Windows 本地视频与图片管理工具**，把重复审核、画面反查和日常选片放在同一个离线工作区里。
 
-[下载 Windows x64 免安装版](https://github.com/xia-AI/FrameLens/releases/latest) · [完整使用说明](帧析使用说明.md) · [旧版升级](#旧版升级) · [源码运行](#源码运行)
+[下载 Windows x64 免安装版](https://github.com/xiaqianye/FrameLens/releases/latest) · [完整使用说明](帧析使用说明.md) · [旧版升级](#旧版升级) · [源码运行](#源码运行)
 
 ![帧析视频库](docs/images/curated.png)
 
